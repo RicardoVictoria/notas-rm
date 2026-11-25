@@ -17,4 +17,3 @@
 
 ### Cuaterniones
 *Nota:*  [Cuaterniones](cuaterniones/cuaterniones.pdf)
-pendiente
